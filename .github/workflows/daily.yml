@@ -1,0 +1,70 @@
+name: Alerta diaria BTC
+
+on:
+  schedule:
+    - cron: "0 13 * * *"     # 08:00 Bogotá. GitHub puede retrasarlo unos minutos.
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      BTC_ALERTS_DIR: ${{ github.workspace }}/data
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Config (el token viene de los secretos, nunca del repo)
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT: "@keepherrera"
+          TELEGRAM_THREAD: "114"
+          PAGE_URL: "https://zonas-omega.vercel.app/"
+        run: |
+          python - <<'EOF'
+          import json, os
+          cfg = {"macos": False, "ntfy_topic": "", "webhook_url": "",
+                 "telegram_token": os.environ.get("TELEGRAM_TOKEN", ""),
+                 "telegram_chat": os.environ.get("TELEGRAM_CHAT", ""),
+                 "telegram_thread": int(os.environ.get("TELEGRAM_THREAD") or 0),
+                 "page_url": os.environ.get("PAGE_URL", ""), "telegram_weekly": False}
+          json.dump(cfg, open(os.path.join(os.environ["BTC_ALERTS_DIR"], "config.json"), "w"))
+          print("telegram configurado:", bool(cfg["telegram_token"] and cfg["telegram_chat"]))
+          EOF
+
+      - name: Alerta
+        id: alert
+        continue-on-error: true
+        run: python alert.py
+
+      - name: Publicar levels.json
+        id: publish
+        continue-on-error: true
+        run: python publish_levels.py
+
+      - name: Guardar estado
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/state.json data/history.json levels.json
+          if git diff --cached --quiet; then echo "sin cambios"; exit 0; fi
+          git commit -m "Datos $(date -u +%F)"
+          for i in 1 2 3; do git push && exit 0; git pull --rebase; done
+          exit 1
+
+      - name: Falla si algo salió mal (GitHub manda correo)
+        if: steps.alert.outcome != 'success' || steps.publish.outcome != 'success'
+        run: |
+          echo "::error::alerta=${{ steps.alert.outcome }} publicación=${{ steps.publish.outcome }}"
+          exit 1

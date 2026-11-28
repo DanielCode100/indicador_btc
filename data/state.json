@@ -1,0 +1,60 @@
+{
+  "bg_cache": {
+    "realized-price": {
+      "d": "2026-11-21",
+      "v": 53180.6
+    },
+    "lth-realized-price": {
+      "d": "2026-11-21",
+      "v": 48297.34
+    },
+    "sth-realized-price": {
+      "d": "2026-11-21",
+      "v": 72827.57
+    },
+    "sopr": {
+      "d": "2026-11-21",
+      "v": 0.9804
+    }
+  },
+  "last_step_date": "2026-11-28",
+  "signal": {
+    "alerted_level": 1,
+    "down_days": 0,
+    "hr_prev": false
+  },
+  "fail_count": 0,
+  "last_run": "2026-11-28T08:00:12",
+  "last_snapshot": {
+    "date": "2026-11-28",
+    "price": 59152.4,
+    "level": 1,
+    "level_name": "Acumular",
+    "mvrv": 1.1122928285878686,
+    "rp": 53180.6,
+    "lth": 48297.34,
+    "sma200w": 68242.85894285697,
+    "pi_ratio": 1.1958286117635237,
+    "pi_line": 61532.722497877054,
+    "pi_ema": 73582.59012266646,
+    "hash_ribbons": false,
+    "miner_capitulation": false,
+    "cond": {
+      "mvrv_l1": true,
+      "below_200w": true,
+      "mvrv_l2": false,
+      "mvrv_l3": false,
+      "below_lth": false,
+      "pi_bottom": false
+    },
+    "sth": 72827.57,
+    "sopr": 0.9804,
+    "fng": 10,
+    "onchain_date": "2026-11-21",
+    "onchain_age": 7,
+    "bg_cached": false,
+    "bg_errors": [],
+    "ath": 124766.5
+  },
+  "last_weekly": "2026-W48"
+}
