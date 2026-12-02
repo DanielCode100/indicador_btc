@@ -1,42 +1,42 @@
 {
   "bg_cache": {
     "realized-price": {
-      "d": "2026-11-24",
-      "v": 53070.73
+      "d": "2026-11-25",
+      "v": 53003.75
     },
     "lth-realized-price": {
-      "d": "2026-11-24",
-      "v": 48211.06
+      "d": "2026-11-25",
+      "v": 48159.81
     },
     "sth-realized-price": {
-      "d": "2026-11-24",
-      "v": 72380.48
+      "d": "2026-11-25",
+      "v": 72125.11
     },
     "sopr": {
-      "d": "2026-11-24",
-      "v": 0.9841
+      "d": "2026-11-25",
+      "v": 0.98
     }
   },
-  "last_step_date": "2026-12-01",
+  "last_step_date": "2026-12-02",
   "signal": {
     "alerted_level": 1,
     "down_days": 0,
     "hr_prev": false
   },
   "fail_count": 0,
-  "last_run": "2026-12-01T03:44:21",
+  "last_run": "2026-12-02T11:43:04",
   "last_snapshot": {
-    "date": "2026-12-01",
-    "price": 60459.5,
+    "date": "2026-12-02",
+    "price": 59815.6,
     "level": 1,
     "level_name": "Acumular",
-    "mvrv": 1.1392249550741058,
-    "rp": 53070.73,
-    "lth": 48211.06,
-    "sma200w": 68324.16787142839,
-    "pi_ratio": 1.192479279770408,
-    "pi_line": 61260.29402972419,
-    "pi_ema": 73051.63130308893,
+    "mvrv": 1.128516378558121,
+    "rp": 53003.75,
+    "lth": 48159.81,
+    "sma200w": 68346.54997857125,
+    "pi_ratio": 1.1912032102034982,
+    "pi_line": 61169.71152017004,
+    "pi_ema": 72865.55673004845,
     "hash_ribbons": false,
     "miner_capitulation": true,
     "cond": {
@@ -47,10 +47,10 @@
       "below_lth": false,
       "pi_bottom": false
     },
-    "sth": 72380.48,
-    "sopr": 0.9841,
+    "sth": 72125.11,
+    "sopr": 0.98,
     "fng": 12,
-    "onchain_date": "2026-11-24",
+    "onchain_date": "2026-11-25",
     "onchain_age": 7,
     "bg_cached": false,
     "bg_errors": [],
