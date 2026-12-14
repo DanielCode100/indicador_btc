@@ -1,42 +1,42 @@
 {
   "bg_cache": {
     "realized-price": {
-      "d": "2026-12-06",
-      "v": 51820.01
+      "d": "2026-12-07",
+      "v": 51682.24
     },
     "lth-realized-price": {
-      "d": "2026-12-06",
-      "v": 47689.74
+      "d": "2026-12-07",
+      "v": 47599.49
     },
     "sth-realized-price": {
-      "d": "2026-12-06",
-      "v": 65208.47
+      "d": "2026-12-07",
+      "v": 64709.89
     },
     "sopr": {
-      "d": "2026-12-06",
-      "v": 0.981
+      "d": "2026-12-07",
+      "v": 0.9676
     }
   },
-  "last_step_date": "2026-12-13",
+  "last_step_date": "2026-12-14",
   "signal": {
     "alerted_level": 3,
-    "down_days": 1,
+    "down_days": 0,
     "hr_prev": false
   },
   "fail_count": 0,
-  "last_run": "2026-12-13T05:09:17",
+  "last_run": "2026-12-14T04:19:41",
   "last_snapshot": {
-    "date": "2026-12-13",
-    "price": 48350.3,
-    "level": 2,
-    "level_name": "Compra fuerte",
-    "mvrv": 0.9330430464988332,
-    "rp": 51820.01,
-    "lth": 47689.74,
-    "sma200w": 68543.99874285697,
-    "pi_ratio": 1.15591456793447,
-    "pi_line": 60034.24863694286,
-    "pi_ema": 69394.46257444235,
+    "date": "2026-12-14",
+    "price": 47258.4,
+    "level": 3,
+    "level_name": "Máxima convicción",
+    "mvrv": 0.9144030908877016,
+    "rp": 51682.24,
+    "lth": 47599.49,
+    "sma200w": 68561.91783571412,
+    "pi_ratio": 1.152752351296754,
+    "pi_line": 59935.75141188979,
+    "pi_ema": 69091.07836679369,
     "hash_ribbons": false,
     "miner_capitulation": false,
     "cond": {
@@ -44,17 +44,17 @@
       "below_200w": true,
       "mvrv_l2": true,
       "mvrv_l3": false,
-      "below_lth": false,
+      "below_lth": true,
       "pi_bottom": false
     },
-    "sth": 65208.47,
-    "sopr": 0.981,
-    "fng": 7,
-    "onchain_date": "2026-12-06",
+    "sth": 64709.89,
+    "sopr": 0.9676,
+    "fng": 6,
+    "onchain_date": "2026-12-07",
     "onchain_age": 7,
     "bg_cached": false,
     "bg_errors": [],
     "ath": 124766.5
   },
-  "last_weekly": "2026-W48"
+  "last_weekly": "2026-W51"
 }
