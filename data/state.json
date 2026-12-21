@@ -1,60 +1,60 @@
 {
   "bg_cache": {
     "realized-price": {
-      "d": "2026-12-13",
-      "v": 50878.71
+      "d": "2026-12-14",
+      "v": 50823.25
     },
     "lth-realized-price": {
-      "d": "2026-12-13",
-      "v": 47171.12
+      "d": "2026-12-14",
+      "v": 47129.14
     },
     "sth-realized-price": {
-      "d": "2026-12-13",
-      "v": 61299.9
+      "d": "2026-12-14",
+      "v": 61127.2
     },
     "sopr": {
-      "d": "2026-12-13",
-      "v": 0.9427
+      "d": "2026-12-14",
+      "v": 0.9724
     }
   },
-  "last_step_date": "2026-12-20",
+  "last_step_date": "2026-12-21",
   "signal": {
     "alerted_level": 3,
     "down_days": 0,
     "hr_prev": false
   },
   "fail_count": 0,
-  "last_run": "2026-12-20T17:40:00",
+  "last_run": "2026-12-21T21:37:17",
   "last_snapshot": {
-    "date": "2026-12-20",
-    "price": 46765.1,
+    "date": "2026-12-21",
+    "price": 44746.6,
     "level": 3,
     "level_name": "Máxima convicción",
-    "mvrv": 0.9191486969697148,
-    "rp": 50878.71,
-    "lth": 47171.12,
-    "sma200w": 68655.45135714267,
-    "pi_ratio": 1.1337949363243804,
-    "pi_line": 59317.39793205965,
-    "pi_ema": 67253.76541130751,
+    "mvrv": 0.8804356273949423,
+    "rp": 50823.25,
+    "lth": 47129.14,
+    "sma200w": 68670.46659999981,
+    "pi_ratio": 1.1306758955907472,
+    "pi_line": 59213.21102653948,
+    "pi_ema": 66950.95040823643,
     "hash_ribbons": false,
     "miner_capitulation": false,
     "cond": {
       "mvrv_l1": true,
       "below_200w": true,
       "mvrv_l2": true,
-      "mvrv_l3": false,
+      "mvrv_l3": true,
       "below_lth": true,
       "pi_bottom": false
     },
-    "sth": 61299.9,
-    "sopr": 0.9427,
-    "fng": 13,
-    "onchain_date": "2026-12-13",
+    "sth": 61127.2,
+    "sopr": 0.9724,
+    "fng": 14,
+    "onchain_date": "2026-12-14",
     "onchain_age": 7,
     "bg_cached": false,
     "bg_errors": [],
     "ath": 124766.5
   },
-  "last_weekly": "2026-W51"
+  "last_weekly": "2026-W52"
 }
