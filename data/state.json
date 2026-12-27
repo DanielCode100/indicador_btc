@@ -1,56 +1,56 @@
 {
   "bg_cache": {
     "realized-price": {
-      "d": "2026-12-19",
-      "v": 49800.99
+      "d": "2026-12-20",
+      "v": 49838.03
     },
     "lth-realized-price": {
-      "d": "2026-12-19",
-      "v": 46569.47
+      "d": "2026-12-20",
+      "v": 46635.95
     },
     "sth-realized-price": {
-      "d": "2026-12-19",
-      "v": 58100.74
+      "d": "2026-12-20",
+      "v": 58010.7
     },
     "sopr": {
-      "d": "2026-12-19",
-      "v": 0.9903
+      "d": "2026-12-20",
+      "v": 1.0238
     }
   },
-  "last_step_date": "2026-12-26",
+  "last_step_date": "2026-12-27",
   "signal": {
     "alerted_level": 3,
-    "down_days": 4,
-    "hr_prev": false
+    "down_days": 5,
+    "hr_prev": true
   },
   "fail_count": 0,
-  "last_run": "2026-12-26T17:59:11",
+  "last_run": "2026-12-27T18:25:26",
   "last_snapshot": {
-    "date": "2026-12-26",
-    "price": 49338.6,
-    "level": 2,
-    "level_name": "Compra fuerte",
-    "mvrv": 0.9907152448174223,
-    "rp": 49800.99,
-    "lth": 46569.47,
-    "sma200w": 68754.4493857141,
-    "pi_ratio": 1.120429525295701,
-    "pi_line": 58706.11894692165,
-    "pi_ema": 65776.06898365238,
-    "hash_ribbons": false,
+    "date": "2026-12-27",
+    "price": 50174.2,
+    "level": 1,
+    "level_name": "Acumular",
+    "mvrv": 1.0067452505646792,
+    "rp": 49838.03,
+    "lth": 46635.95,
+    "sma200w": 68773.6585357141,
+    "pi_ratio": 1.1188894946799135,
+    "pi_line": 58601.758840764545,
+    "pi_ema": 65568.8923366972,
+    "hash_ribbons": true,
     "miner_capitulation": false,
     "cond": {
       "mvrv_l1": true,
       "below_200w": true,
-      "mvrv_l2": true,
+      "mvrv_l2": false,
       "mvrv_l3": false,
       "below_lth": false,
       "pi_bottom": false
     },
-    "sth": 58100.74,
-    "sopr": 0.9903,
-    "fng": 15,
-    "onchain_date": "2026-12-19",
+    "sth": 58010.7,
+    "sopr": 1.0238,
+    "fng": 16,
+    "onchain_date": "2026-12-20",
     "onchain_age": 7,
     "bg_cached": false,
     "bg_errors": [],
